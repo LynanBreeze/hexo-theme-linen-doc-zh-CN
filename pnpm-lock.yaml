@@ -39,8 +39,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       hexo-theme-linen:
-        specifier: ^1.0.70
-        version: 1.0.70(hexo@8.1.1(chokidar@3.6.0))
+        specifier: ^1.0.72
+        version: 1.0.72(hexo@8.1.1(chokidar@3.6.0))
       moment:
         specifier: ^2.30.1
         version: 2.30.1
@@ -525,8 +525,8 @@ packages:
     resolution: {integrity: sha512-u4s0ty9Aew6jV+a9oMrXBwhrRpUQ0U8PWM/88a5aHgDru58VY81mVrxOFxs788NAsWQ8OvsJtF5m7mnXoRnSIA==}
     engines: {node: '>=12.13.0'}
 
-  hexo-theme-linen@1.0.70:
-    resolution: {integrity: sha512-POEtcxcyqK8dYryuoFk42AQhP2yWeMEZxrBJsmG3MWwhx7dXa7BbHLJNZz8APOSSfhXxB/T67wfJaan6MhjliA==}
+  hexo-theme-linen@1.0.72:
+    resolution: {integrity: sha512-i8GKLDf2Gzk4dBgerLx7jCyTL78EtlpkCARJYY3pqkg7FFLCORdA6R/aNfOBtG6BxNwom82MeQwgcfr4v6iBLA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       hexo: '>=7.0.0'
@@ -1477,7 +1477,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  hexo-theme-linen@1.0.70(hexo@8.1.1(chokidar@3.6.0)):
+  hexo-theme-linen@1.0.72(hexo@8.1.1(chokidar@3.6.0)):
     dependencies:
       hexo: 8.1.1(chokidar@3.6.0)
       hexo-pagination: 4.0.0
